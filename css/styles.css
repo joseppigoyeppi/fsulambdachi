@@ -2881,6 +2881,31 @@ body.has-orders-bar {
     margin-top: 0;
 }
 
+/* Story groups wrapped so the combined October & November issue can reuse them */
+.newsletter-part > .newsletter-section-title:first-of-type {
+    margin-top: 30px;
+}
+
+.newsletter-body > .newsletter-part:first-child > .newsletter-section-title:first-of-type,
+.newsletter-greeting + .newsletter-part > .newsletter-section-title:first-of-type {
+    margin-top: 0;
+}
+
+.newsletter-month-title + .newsletter-part > .newsletter-section-title:first-of-type {
+    margin-top: 12px;
+}
+
+/* Month divider in the combined issue */
+.newsletter-month-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #4B0082;
+    margin: 44px 0 0;
+    padding-top: 24px;
+    border-top: 1px solid #e3dce8;
+}
+
 .newsletter-body p {
     font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif;
     font-size: 15px;
@@ -2976,8 +3001,8 @@ body.has-orders-bar {
 }
 
 .newsletter-photo--portrait img {
+    width: 100%;
     max-width: 420px;
-    margin: 0 auto;
 }
 
 /* Two photos side by side. Each item's --ar is its image's width divided
