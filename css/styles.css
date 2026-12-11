@@ -1580,34 +1580,46 @@ button {
 }
 
 /* ============================================
-   Officers Grid (Text-only Leadership Cards)
+   Officers Grid (Leadership page)
    ============================================ */
 
 .officers-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: var(--space-md);
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: var(--space-lg);
     max-width: 1000px;
     margin: 0 auto;
 }
 
 .officer-card {
     background: var(--white);
-    padding: var(--space-lg) var(--space-xl);
-    border-radius: var(--radius-lg);
-    border-left: 3px solid var(--gold);
-    box-shadow: var(--shadow-md);
-    transition: border-color 0.3s ease;
+    border: 1px solid var(--gray-300);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    transition: border-color 0.2s ease;
     text-align: left;
 }
 
 .officer-card:hover {
-    border-left-color: var(--gold-light);
+    border-color: var(--gray-500);
+}
+
+.officer-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    background: var(--gray-200);
+}
+
+.officer-body {
+    padding: var(--space-md) var(--space-lg) var(--space-lg);
 }
 
 .officer-position {
     display: block;
-    font-size: 0.8rem;
+    font-size: 0.75rem;
     font-weight: 600;
     color: var(--purple);
     text-transform: uppercase;
@@ -1617,10 +1629,26 @@ button {
 
 .officer-name {
     font-family: var(--font-display);
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     font-weight: 600;
     color: var(--gray-900);
     margin: 0;
+}
+
+.officer-role {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--gray-700);
+    margin-top: 0.15rem;
+}
+
+.officer-zp {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--gray-600);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.03em;
+    margin-top: 0.15rem;
 }
 
 .officer-email {
@@ -1629,10 +1657,101 @@ button {
     color: var(--purple);
     margin-top: 0.25rem;
     text-decoration: none;
+    overflow-wrap: anywhere;
 }
 
 .officer-email:hover {
     text-decoration: underline;
+}
+
+/* Chairmen and delegates: a plain ledger under the officer cards */
+.officer-table-wrap {
+    max-width: 1000px;
+    margin: var(--space-3xl) auto 0;
+}
+
+.officer-table-title {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--gray-900);
+    margin: 0 0 var(--space-md);
+}
+
+.officer-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border: 1px solid var(--gray-300);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    font-size: 0.95rem;
+}
+
+.officer-table th {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--gray-600);
+    text-align: left;
+    background: var(--gray-100);
+    padding: 0.7rem 1rem;
+    border-bottom: 1px solid var(--gray-300);
+}
+
+.officer-table td {
+    padding: 0.7rem 1rem;
+    border-bottom: 1px solid var(--gray-200);
+    color: var(--gray-800);
+}
+
+.officer-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.officer-table .officer-table-zp {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+    .officers-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-sm);
+    }
+
+    .officer-body {
+        padding: 0.6rem 0.7rem 0.8rem;
+    }
+
+    .officer-position {
+        font-size: 0.65rem;
+    }
+
+    .officer-name {
+        font-size: 1rem;
+    }
+
+    .officer-role {
+        font-size: 0.8rem;
+    }
+
+    .officer-zp,
+    .officer-email {
+        font-size: 0.75rem;
+    }
+
+    .officer-table {
+        font-size: 0.85rem;
+    }
+
+    .officer-table th,
+    .officer-table td {
+        padding: 0.6rem 0.6rem;
+    }
 }
 
 /* ============================================
