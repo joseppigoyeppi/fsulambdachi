@@ -3293,6 +3293,15 @@ body.has-orders-bar {
         font-size: 28px;
     }
 
+    /* Long badges ("October, November & December 2026") wrap instead of
+       running past the header on phones */
+    .newsletter-date-badge {
+        max-width: 100%;
+        white-space: normal;
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
     .newsletter-body {
         padding: 25px 20px 15px;
     }
