@@ -6,7 +6,7 @@ No submission limits, no third-party service.
 
 | Form | Page | Script | Spreadsheet |
 |---|---|---|---|
-| Cookout RSVP | `rsvp.html.disabled` (parked after the 2026 cookout) | `rsvp-to-sheet.gs` | 2026 Alumni Cookout RSVPs |
+| Cookout RSVP | removed after the 2026 cookout (last version is in git history as `rsvp.html.disabled`) | `rsvp-to-sheet.gs` | 2026 Alumni Cookout RSVPs |
 | Contact update | `pages/contact.html` | `contact-to-sheet.gs` | Zeta-Rho Zeta Alumni Contact List |
 | Career mentor request | `mentor.html` (served at `/mentor`, not in the nav) | `mentor-to-sheet.gs` | Career Mentor Requests, "Mentor Requests" tab |
 | Alumni mentor sign-up | `become-a-mentor.html` (served at `/become-a-mentor`, "Mentor" in the nav) | `mentor-to-sheet.gs` (same deployment) | Career Mentor Requests, "Alumni Mentors" tab |

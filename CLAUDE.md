@@ -5,7 +5,7 @@ Static site (no build step) for the Lambda Chi Alpha Zeta Rho chapter at Florida
 Project-specific notes for applying the guide below:
 
 - Purple (`#4A1E6D`), green (`#1A7D3D`), and gold (`#C9A227`) are Lambda Chi Alpha's genuine brand colors. The "purple ban" applies only to the canonical AI purples (`#7c3aed` family), not brand purple.
-- The unlinked easter-egg pages (`pages/evil-ritual.html`, `shiesty.html`, `wanted.html`, `free-declan.html`, `spearmaster.html` and their css/js) are intentionally over-the-top joke pages. They are exempt from the de-slop doctrine. Do not "fix" them.
+- The joke pages (evil-ritual, shiesty, wanted, free-declan, spearmaster) were taken off the site on purpose. GitHub Pages serves every file in this repo, so do not add them back here.
 - This is a heritage/brotherhood site, not a SaaS product. Where the guide assumes marketplace furniture (pricing rows, inventory), translate the spirit: dense real facts (dates, names, zeta numbers, real photos) beat icon-card trios and adjectives.
 
 ---
